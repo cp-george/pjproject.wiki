@@ -32,9 +32,8 @@ And to use the config file:
 $ ./pjsua --config-file alice.cfg
 
 
-
 In order to establish a connection between two clients, you must run the two user agents:
- ./pjproject/pjsip-apps/bin/pjsua-i686-pc-linux-gnu --config-file alice.cfg   on one client
- ./pjproject/pjsip-apps/bin/pjsua-i686-pc-linux-gnu --config-file bob.cfg   on another client 
+./pjproject/pjsip-apps/bin/pjsua-i686-pc-linux-gnu --config-file alice.cfg   on one client
+./pjproject/pjsip-apps/bin/pjsua-i686-pc-linux-gnu --config-file bob.cfg   on another client 
 
 
