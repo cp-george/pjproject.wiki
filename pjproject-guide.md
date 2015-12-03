@@ -1,4 +1,4 @@
-**Running the Applications**
+Running the Applications
 
 Basic Peer-to-Peer
 The easiest way to use pjsua is to use it in serverless configuration, to call or receive calls from 
@@ -20,7 +20,7 @@ $ ./pjsua --id sip:alice@example.com --registrar sip:example.com \
 --realm  * --username alice --password secret
 
 Config File
-The config file basicaly are the same command line arguments, saved in a file! For example, to 
+The config file basically are the same command line arguments, saved in a file! For example, to 
 specify above command line in the file called alice.cfg:
 # This is a comment in the config file.
 --id sip:alice@example.com
@@ -31,7 +31,10 @@ specify above command line in the file called alice.cfg:
 And to use the config file:
 $ ./pjsua --config-file alice.cfg
 
-Usage
- ./pjsip-apps/bin/pjsua-i686-pc-linux-gnu
+
+
+In order to establish a connection between two clients, you must run the two user agents:
+ ./pjproject/pjsip-apps/bin/pjsua-i686-pc-linux-gnu --config-file alice.cfg   on one client
+ ./pjproject/pjsip-apps/bin/pjsua-i686-pc-linux-gnu --config-file bob.cfg   on another client 
 
 
