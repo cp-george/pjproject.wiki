@@ -6,7 +6,7 @@ So in order to run two clients and test their functionality, you run the command
 ./pjsua-i686-pc-linux-gnu --config-file bob.cfg     
 
 The cfg files hold some configurations for registering to the IMS network based on OpenIMSCore.  
-Of course, the ip address and domain name must be change to the values according to you network either local or public.
+Of course, the ip address and domain name must be changed to the values according to you network either local or public.
 
 Enjoy.
 
