@@ -22,7 +22,6 @@ $ ./pjsua --id sip:alice@example.com --registrar sip:example.com \
 Config File
 The config file basically are the same command line arguments, saved in a file! For example, to 
 specify above command line in the file called alice.cfg:
-# This is a comment in the config file.
 --id sip:alice@example.com
 --registrar sip:example.com
 --realm *
@@ -30,10 +29,3 @@ specify above command line in the file called alice.cfg:
 --password secret 
 And to use the config file:
 $ ./pjsua --config-file alice.cfg
-
-
-In order to establish a connection between two clients, you must run the two user agents:
-./pjproject/pjsip-apps/bin/pjsua-i686-pc-linux-gnu --config-file alice.cfg   on one client
-./pjproject/pjsip-apps/bin/pjsua-i686-pc-linux-gnu --config-file bob.cfg   on another client 
-
-
